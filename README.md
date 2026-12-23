@@ -22,7 +22,7 @@ This repository contains the code used for data preparation, quality control, di
 
 ### Data statement
 
-- Data used in this project come from the Global Parkinson's Genetics Program (GP2), specifically Tier 1 data from release 12 ([DOI: 10.5281/zenodo.20932193](https://doi.org/10.5281/zenodo.20932193)), together with NULISAseq Neuro220 plasma proteomic data.
+- Data used in this project come from the Global Parkinson's Genetics Program (GP2), specifically data from release 12 ([DOI: 10.5281/zenodo.20932193](https://doi.org/10.5281/zenodo.20932193)), together with NULISAseq Neuro220 plasma proteomic data.
 - GP2 data can be requested through the [Accelerating Medicines Partnership in Parkinson's Disease (AMP PD)](https://amp-pd.org/).
 - Data used for replication were obtained from the [Parkinson's Progression Markers Initiative (PPMI)](https://www.ppmi-info.org/access-data-specimens/data).
 - Individual-level data are controlled-access and are not included in this repository. Researchers must obtain the appropriate data access permissions before reproducing these analyses.
